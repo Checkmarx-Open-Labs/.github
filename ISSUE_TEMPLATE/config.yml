@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question or share an idea
+    url: https://github.com/orgs/Checkmarx-Open-Labs/discussions
+    about: Questions and open-ended ideas belong in Discussions.
+  - name: Report a security vulnerability
+    url: https://github.com/Checkmarx-Open-Labs/.github/blob/main/SECURITY.md
+    about: Please do NOT file public issues for vulnerabilities.
+  - name: Checkmarx product support
+    url: https://support.checkmarx.com
+    about: For issues with Checkmarx One, SAST or other commercial products.

@@ -1,0 +1,55 @@
+name: Bug report
+description: Something isn't working as documented
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Do not include secrets, API keys, tokens, tenant URLs, scan results or customer data.** Redact logs before pasting.
+        Security vulnerabilities must be reported privately. See SECURITY.md.
+  - type: input
+    id: version
+    attributes:
+      label: Tool / SDK version
+      placeholder: v1.2.3
+    validations:
+      required: true
+  - type: input
+    id: cx-version
+    attributes:
+      label: Checkmarx product and version
+      description: e.g. Checkmarx One (SaaS), Checkmarx SAST 9.7
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, runtime versions, CI system
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Include what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs (redacted)
+      render: shell
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmations
+      options:
+        - label: I searched existing issues and discussions.
+          required: true
+        - label: I removed all secrets and customer data from this report.
+          required: true
